@@ -1,0 +1,17 @@
+Open the Zoom chat text file.
+
+Read all lines one by one.
+
+Check if a line has the pattern: From <Name> to Everyone:.
+
+Extract the student’s name from the line.
+
+Ignore teacher’s name.
+
+Add +1 point each time the student posts a message.
+
+Keep track of points in a table (Name → Points).
+
+After all lines are read, sort the table by highest points.
+
+Show the results as a leaderboard.
